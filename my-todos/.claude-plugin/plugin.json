@@ -1,0 +1,1 @@
+{ "name": "my-todos", "version": "0.2.0", "author": { "name": "ninjabob" }, "description": "A pane that collects the things Claude asks you to do yourself, so they don't get lost in the scrollback", "types": "./types/index.d.ts" }

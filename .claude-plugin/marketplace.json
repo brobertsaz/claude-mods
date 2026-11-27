@@ -1,0 +1,8 @@
+{
+  "name": "bob-mods",
+  "owner": { "name": "ninjabob" },
+  "metadata": { "description": "Personal Claude Code mods, installed user-wide" },
+  "plugins": [
+    { "name": "my-todos", "source": "./my-todos", "description": "Pane that collects the things Claude asks you to do yourself" }
+  ]
+}
